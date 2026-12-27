@@ -1,9 +1,5 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg"><img src="./assets/banner-light.svg" width="100%" alt="Nahom Tsegaye, full-stack developer"></picture>
 
-**Hi, I'm Nahom.** I'm a self-taught full-stack developer at **Exibeat**, a remote product team in Germany. I work mostly in TypeScript, taking features from the database and API through to the interface, on web and mobile.
-
-Outside work I build small tools that solve one annoying problem properly. Lately that means Rust and Kotlin.
-
 ## Featured projects
 
 <table>
