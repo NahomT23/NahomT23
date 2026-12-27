@@ -4,8 +4,6 @@
 
 Outside work I build small tools that solve one annoying problem properly. Lately that means Rust and Kotlin.
 
-<a href="https://portfolio-n23.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio-dark.svg"><img src="./assets/portfolio-light.svg" width="100%" alt="Visit my portfolio at portfolio-n23.vercel.app"></picture></a>
-
 ## Featured projects
 
 <table>
@@ -25,16 +23,16 @@ Outside work I build small tools that solve one annoying problem properly. Latel
 </tr>
 <tr>
 <td width="50%" valign="top">
+<h3><a href="https://github.com/NahomT23/linkguard">LinkGuard</a></h3>
+<p>Paste a link, a message or a QR code to see if it looks like phishing, with the reasons in plain words.</p>
+<p><code>TypeScript</code> <code>Next.js</code> <code>WebAssembly</code></p>
+<p><a href="https://github.com/NahomT23/linkguard">View the code</a></p>
+</td>
+<td width="50%" valign="top">
 <h3><a href="https://github.com/NahomT23/task-manager">Taskflow</a></h3>
 <p>Task management for teams, with admin and member roles, live chat, reports and an AI assistant.</p>
 <p><code>TypeScript</code> <code>React</code> <code>Express</code> <code>MongoDB</code> <code>Redis</code></p>
 <p><a href="https://task-manager-pi-hazel.vercel.app">Open the live app</a></p>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/NahomT23/subscription-tracker">Sublog</a></h3>
-<p>Tracks your subscriptions and emails you the day before each one renews.</p>
-<p><code>TypeScript</code> <code>React</code> <code>Express</code> <code>MongoDB</code></p>
-<p><a href="https://github.com/NahomT23/subscription-tracker">View the code</a></p>
 </td>
 </tr>
 </table>
@@ -49,4 +47,4 @@ Outside work I build small tools that solve one annoying problem properly. Latel
 
 ## Get in touch
 
-[Portfolio](https://portfolio-n23.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/nahom-tsegaye-5b9194341/) · [Telegram](https://t.me/nahomT23)
+[LinkedIn](https://www.linkedin.com/in/nahom-tsegaye-5b9194341/) · [Telegram](https://t.me/nahomT23)
